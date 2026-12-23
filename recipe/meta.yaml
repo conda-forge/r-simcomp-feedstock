@@ -3,7 +3,7 @@
 
 package:
   name: r-simcomp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0317f9780b49aa86cc071681cf7f3f0106d0e1d3f9d99d6c4916c230f1e479d2
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
